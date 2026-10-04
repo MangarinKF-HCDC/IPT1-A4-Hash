@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/menubar"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:background="@drawable/rounded_rect"
+    android:clipToOutline="true"
+    android:elevation="4dp"
+    android:outlineProvider="background">
+
+    <View
+        android:id="@+id/menubar_blur_background"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/glass"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Selection pill sits behind the icon and label. -->
+    <View
+        android:id="@+id/menuIndicator"
+        android:layout_width="60dp"
+        android:layout_height="56dp"
+        android:background="@drawable/glass_button"
+        app:layout_constraintBottom_toBottomOf="@+id/superButtonHome"
+        app:layout_constraintEnd_toEndOf="@+id/superButtonHome"
+        app:layout_constraintStart_toStartOf="@+id/superButtonHome"
+        app:layout_constraintTop_toTopOf="@+id/superButtonHome" />
+
+    <!-- Home Tab Slot -->
+    <LinearLayout
+        android:id="@+id/superButtonHome"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/superButtonFind"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Home"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/home" />
+
+        <TextView
+            android:id="@+id/label_home"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Home"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Search Tab Slot -->
+    <LinearLayout
+        android:id="@+id/superButtonFind"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/superButtonRewards"
+        app:layout_constraintStart_toEndOf="@+id/superButtonHome"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Search"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/search" />
+
+        <TextView
+            android:id="@+id/label_search"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Search"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Rewards Tab Slot -->
+    <LinearLayout
+        android:id="@+id/superButtonRewards"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/superButtonProfile"
+        app:layout_constraintStart_toEndOf="@+id/superButtonFind"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Rewards"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/rewards" />
+
+        <TextView
+            android:id="@+id/label_rewards"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Rewards"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Profile Tab Slot -->
+    <LinearLayout
+        android:id="@+id/superButtonProfile"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginVertical="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/superButtonRewards"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Profile"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/accounts" />
+
+        <TextView
+            android:id="@+id/label_accounts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Profile"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
