@@ -14,19 +14,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.IPT101Hash_Logo" >
         <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity-alias
             android:name=".MainActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize" >
+            android:targetActivity=".ui.MainActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-        </activity>
-        <activity android:name=".FindActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
-        <activity android:name=".RewardsActivity" android:exported="false" />
-        <activity android:name=".ProfileActivity" android:exported="false" />
-        <activity android:name=".ArticleActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        </activity-alias>
+        <activity android:name=".ui.FindActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.RewardsActivity" android:exported="false" />
+        <activity android:name=".ui.ProfileActivity" android:exported="false" />
+        <activity android:name=".ui.ArticleActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.AuthActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

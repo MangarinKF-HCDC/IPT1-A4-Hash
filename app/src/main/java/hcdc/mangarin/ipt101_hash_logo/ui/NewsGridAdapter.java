@@ -1,4 +1,7 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.ui;
+
+import hcdc.mangarin.ipt101_hash_logo.R;
+import hcdc.mangarin.ipt101_hash_logo.model.NewsItem;
 
 import android.graphics.drawable.Drawable;
 import android.view.LayoutInflater;

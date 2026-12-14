@@ -1,4 +1,4 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.data;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -13,7 +13,7 @@ public class SavedStore {
     private final SharedPreferences prefs;
 
     public SavedStore(Context context) {
-        prefs = context.getSharedPreferences("hash_prefs", Context.MODE_PRIVATE);
+        prefs = AccountState.preferences(context);
     }
 
     public List<Integer> getIds() {

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="article_share_via_hash">%1$s via Hash</string>
+    <string name="article_share_title">Share story</string>
+    <string name="comment_options">Comment options</string>
+    <string name="comment_edit">Edit</string>
+    <string name="comment_delete">Delete</string>
+    <string name="comment_edit_title">Edit comment</string>
+    <string name="comment_delete_title">Delete this comment?</string>
+    <string name="comment_delete_message">It will be removed for everyone.</string>
+    <string name="comment_save">Save</string>
+    <string name="comment_empty_error">Write a comment first.</string>
+    <string name="comment_length_error">Use 1,000 characters or fewer.</string>
+    <string name="comment_error">Couldn’t update comments. Check your connection and try again.</string>
+    <string name="comment_loading">Loading comments…</string>
+    <string name="comment_unavailable">Comments unavailable</string>
+    <string name="comment_signed_out">Log in to view and post comments</string>
+    <string name="comment_profile_required">Open Profile to sync your name, then try again.</string>
+    <string name="comment_sending">Sending…</string>
+    <string name="comment_edited_time">%1$s · edited</string>
+    <string name="comment_reader">Reader</string>
+    <string name="comment_at_least">Comments (%1$d+)</string>
+    <plurals name="comment_count">
+        <item quantity="one">Comment (%1$d)</item>
+        <item quantity="other">Comments (%1$d)</item>
+    </plurals>
+</resources>

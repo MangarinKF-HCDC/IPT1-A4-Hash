@@ -1,4 +1,4 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.model;
 
 import java.util.Arrays;
 import java.util.List;

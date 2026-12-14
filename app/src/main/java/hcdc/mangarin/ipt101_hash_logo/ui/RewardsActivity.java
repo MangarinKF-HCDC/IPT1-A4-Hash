@@ -1,4 +1,8 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.ui;
+
+import hcdc.mangarin.ipt101_hash_logo.R;
+import hcdc.mangarin.ipt101_hash_logo.data.GoalStore;
+import hcdc.mangarin.ipt101_hash_logo.model.Goal;
 
 import android.os.Bundle;
 import android.view.View;

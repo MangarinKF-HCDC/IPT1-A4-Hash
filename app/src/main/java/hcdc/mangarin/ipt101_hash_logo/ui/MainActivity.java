@@ -1,4 +1,11 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.ui;
+
+import hcdc.mangarin.ipt101_hash_logo.R;
+import hcdc.mangarin.ipt101_hash_logo.data.GoalStore;
+import hcdc.mangarin.ipt101_hash_logo.data.NewsRepository;
+import hcdc.mangarin.ipt101_hash_logo.data.ProfileStore;
+import hcdc.mangarin.ipt101_hash_logo.model.Goal;
+import hcdc.mangarin.ipt101_hash_logo.model.NewsItem;
 
 import android.graphics.RenderEffect;
 import android.graphics.Shader;
@@ -79,7 +86,7 @@ public class MainActivity extends BaseActivity {
 
     private void showRandomStories() {
         List<NewsItem> pool = new ArrayList<>();
-        for (NewsItem item : NewsRepository.getAll()) {
+        for (NewsItem item : NewsRepository.getAll(this)) {
             if (item.imageRes != 0 || (item.assetPath != null && !item.assetPath.isEmpty())) {
                 pool.add(item);
             }

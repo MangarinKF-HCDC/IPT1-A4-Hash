@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/auth_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient" android:importantForAutofill="noExcludeDescendants" android:fillViewport="true" android:fitsSystemWindows="false" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:gravity="center_horizontal" android:paddingStart="20dp" android:paddingTop="12dp" android:paddingEnd="20dp" android:paddingBottom="24dp"
+        android:focusableInTouchMode="true">
+        <ImageButton android:id="@+id/auth_back" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="start"
+            android:background="@drawable/glass_circle" android:padding="13dp" android:scaleType="fitCenter"
+            android:src="@drawable/ic_arrow_back" android:contentDescription="@string/auth_back" />
+        <ImageView android:layout_width="76dp" android:layout_height="76dp" android:layout_marginBottom="12dp"
+            android:src="@drawable/logo" android:scaleType="fitCenter" android:contentDescription="@string/app_name" />
+        <LinearLayout android:id="@+id/auth_card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/glass_card" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auth_login" android:id="@+id/auth_title" android:textColor="#FFFFFF" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auth_reset_sub" android:visibility="gone" android:id="@+id/auth_subtitle" android:layout_marginTop="6dp" android:layout_marginBottom="8dp" android:textColor="#F2F7FF" android:textSize="14sp" />
+            <androidx.appcompat.widget.AppCompatEditText android:id="@+id/auth_name" style="@style/HashAuthInput" android:hint="@string/auth_name" android:inputType="textPersonName|textCapWords" android:imeOptions="actionNext" android:saveEnabled="false" />
+            <androidx.appcompat.widget.AppCompatEditText android:id="@+id/auth_email" style="@style/HashAuthInput" android:hint="@string/auth_email" android:inputType="textEmailAddress" android:imeOptions="actionNext" android:saveEnabled="false" />
+            <LinearLayout android:id="@+id/auth_password_row" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal" >
+                <androidx.appcompat.widget.AppCompatEditText android:id="@+id/auth_password" style="@style/HashAuthInput"
+                    android:layout_width="0dp" android:layout_weight="1" android:layout_marginTop="0dp"
+                    android:hint="@string/auth_password" android:inputType="textPassword" android:imeOptions="actionDone"
+                    android:saveEnabled="false" />
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/auth_password_eye"
+                    android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="6dp"
+                    android:background="@drawable/glass_circle" android:padding="12dp" android:scaleType="fitCenter"
+                    android:contentDescription="@string/auth_password_show" android:src="@drawable/ic_hash_eye" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/auth_confirm_row" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal" android:visibility='gone'>
+                <androidx.appcompat.widget.AppCompatEditText android:id="@+id/auth_confirm" style="@style/HashAuthInput"
+                    android:layout_width="0dp" android:layout_weight="1" android:layout_marginTop="0dp"
+                    android:hint="@string/auth_confirm_password" android:inputType="textPassword" android:imeOptions="actionDone"
+                    android:saveEnabled="false" />
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/auth_confirm_eye"
+                    android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="6dp"
+                    android:background="@drawable/glass_circle" android:padding="12dp" android:scaleType="fitCenter"
+                    android:contentDescription="@string/auth_confirm_show" android:src="@drawable/ic_hash_eye" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/auth_forgot_button" style="@style/HashAuthLink" android:text="@string/auth_forgot" />
+            <TextView android:id="@+id/auth_error" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:textColor="#FFE1E6" android:textSize="14sp"
+                android:visibility="gone" android:accessibilityLiveRegion="polite" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/auth_submit" style="@style/HashAuthPrimary" android:text="@string/auth_login" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/auth_google" style="@style/HashAuthSecondary"
+                android:drawableStart="@drawable/ic_hash_google" android:drawablePadding="12dp" android:text="@string/auth_google" android:gravity="center" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/auth_switch" style="@style/HashAuthLink" android:text="@string/auth_register" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

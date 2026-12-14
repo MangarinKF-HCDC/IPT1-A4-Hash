@@ -1,4 +1,8 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.ui;
+
+import hcdc.mangarin.ipt101_hash_logo.R;
+import hcdc.mangarin.ipt101_hash_logo.data.NewsRepository;
+import hcdc.mangarin.ipt101_hash_logo.model.NewsItem;
 
 import android.os.Bundle;
 import android.view.View;
@@ -56,7 +60,7 @@ public class FindActivity extends BaseActivity {
             }
         });
 
-        shuffled.addAll(NewsRepository.getAll());
+        shuffled.addAll(NewsRepository.getAll(this));
         Collections.shuffle(shuffled);
 
         filter("");

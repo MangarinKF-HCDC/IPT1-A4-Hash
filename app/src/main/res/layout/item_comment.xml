@@ -1,9 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TextView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_marginBottom="8dp"
-    android:background="@drawable/glass_card"
-    android:padding="12dp"
-    android:textColor="@android:color/white"
-    android:textSize="14sp" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp" android:background="@drawable/glass_card"
+    android:orientation="horizontal" android:padding="10dp">
+
+    <TextView android:id="@+id/comment_avatar" android:layout_width="36dp"
+        android:layout_height="36dp" android:background="@drawable/comment_avatar_background"
+        android:gravity="center" android:importantForAccessibility="no"
+        android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/comment_author" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="2"
+            android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/comment_time" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="2dp"
+            android:textColor="#E1E8FA" android:textSize="12sp" />
+        <TextView android:id="@+id/comment_body" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:textColor="#FFFFFF" android:textSize="14sp" />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/comment_more"
+        android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_gravity="top" android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/comment_options" android:scaleType="center"
+        android:src="@drawable/ic_comment_more" android:visibility="gone" />
+</LinearLayout>

@@ -1,4 +1,6 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.data;
+
+import hcdc.mangarin.ipt101_hash_logo.model.Goal;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -13,11 +15,10 @@ import java.util.Set;
 
 public class GoalStore {
 
-    private static final String PREFS = "hash_prefs";
     private final SharedPreferences prefs;
 
     public GoalStore(Context context) {
-        prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        prefs = AccountState.preferences(context);
         resetIfNewDay();
     }
 

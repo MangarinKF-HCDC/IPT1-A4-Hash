@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp"
+    android:background="@drawable/glass_card" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auth_guest_profile" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auth_guest_profile_body" android:layout_marginTop="6dp" android:layout_marginBottom="8dp" android:textColor="#F2F7FF" android:textSize="15sp" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@+id/profile_login" style="@style/HashAuthPrimary" android:text="@string/auth_login" />
+</LinearLayout>

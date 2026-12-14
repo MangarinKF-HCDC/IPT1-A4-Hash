@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "880348182926",
+    "project_id": "ipt-a4-hash",
+    "storage_bucket": "ipt-a4-hash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880348182926:android:d7bb18ba287155e66a0cdf",
+        "android_client_info": {
+          "package_name": "hcdc.mangarin.ipt101_hash_logo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "880348182926-uev7uocimvtl4psbm07q9qid9knpecdm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "hcdc.mangarin.ipt101_hash_logo",
+            "certificate_hash": "698422db3f31636c1262d8464b7e2c17c865ceda"
+          }
+        },
+        {
+          "client_id": "880348182926-76nq9abi28bv03s3ag4srroqhr4amrfe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ0lpOkyrpoIscT_t1f3iQ2FXKQhNrPjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "880348182926-76nq9abi28bv03s3ag4srroqhr4amrfe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

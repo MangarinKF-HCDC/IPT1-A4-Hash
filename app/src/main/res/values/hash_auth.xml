@@ -1,0 +1,43 @@
+<resources>
+<string name="auth_back">Back</string><string name="auth_login">Log In</string>
+
+<string name="auth_register">Create an account</string>
+<string name="auth_reset_title">Reset password</string><string name="auth_reset_sub">Enter the email you used to sign up.</string>
+<string name="auth_name">Name</string><string name="auth_email">Email</string><string name="auth_password">Password</string>
+<string name="auth_forgot">Forgot password?</string><string name="auth_send_reset">Send reset link</string>
+<string name="auth_google">Continue with Google</string>
+<string name="auth_back_to_login">Back to Log In</string>
+
+<string name="auth_not_live">Account services are not connected yet.</string>
+<string name="auth_guest_title">Log in to continue</string><string name="auth_gate_body">Log in to use this feature.</string>
+<string name="auth_not_now">Not Now</string><string name="auth_guest_profile">You’re browsing as a guest</string>
+<string name="auth_guest_profile_body">Log in to view your profile and saved stories.</string>
+<string name="auth_logout">Log Out</string>
+<string name="auth_email_error">Enter a valid email address.</string><string name="auth_name_error">Enter your name.</string>
+<string name="auth_password_error">Enter your password.</string>
+<style name="HashAuthInput" parent="Widget.AppCompat.EditText">
+<item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+<item name="android:layout_marginTop">10dp</item><item name="android:minHeight">52dp</item>
+<item name="android:background">@drawable/auth_field_background</item><item name="android:paddingHorizontal">14dp</item>
+<item name="android:paddingVertical">12dp</item><item name="android:singleLine">true</item>
+<item name="android:textColor">#FFFFFF</item><item name="android:textColorHint">#DEEAFC</item><item name="android:textSize">16sp</item>
+</style>
+<style name="HashAuthSecondary" parent="Widget.AppCompat.Button">
+<item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+<item name="android:minHeight">48dp</item><item name="android:layout_marginTop">8dp</item>
+<item name="android:background">@drawable/glass_button</item><item name="android:textColor">#FFFFFF</item>
+<item name="android:textSize">15sp</item><item name="android:textAllCaps">false</item><item name="android:textStyle">bold</item>
+<item name="android:paddingHorizontal">16dp</item><item name="android:paddingVertical">8dp</item>
+</style>
+<style name="HashAuthPrimary" parent="HashAuthSecondary">
+<item name="android:background">@drawable/auth_primary_background</item><item name="android:textColor">#12366D</item>
+</style>
+<style name="HashAuthLink" parent="HashAuthSecondary">
+<item name="android:background">?attr/selectableItemBackground</item><item name="android:layout_marginTop">2dp</item><item name="android:textSize">14sp</item>
+</style>
+<string name="auth_confirm_password">Confirm password</string>
+<string name="auth_confirm_required">Confirm your password.</string>
+<string name="auth_password_mismatch">Passwords do not match.</string>
+<string name="auth_password_show">Show password</string><string name="auth_password_hide">Hide password</string>
+<string name="auth_confirm_show">Show confirm password</string><string name="auth_confirm_hide">Hide confirm password</string>
+</resources>

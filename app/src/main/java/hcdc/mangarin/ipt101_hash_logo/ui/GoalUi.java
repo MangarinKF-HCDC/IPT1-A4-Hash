@@ -1,4 +1,6 @@
-package hcdc.mangarin.ipt101_hash_logo;
+package hcdc.mangarin.ipt101_hash_logo.ui;
+
+import hcdc.mangarin.ipt101_hash_logo.R;
 
 import android.content.Context;
 import android.widget.ProgressBar;
